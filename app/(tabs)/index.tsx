@@ -1,9 +1,21 @@
-import { Text, View } from "react-native";
+import { icons } from "@/constants/icons";
+import { images } from "@/constants/images";
+import { Image, ScrollView, Text, View } from "react-native";
 
 export default function Index() {
   return (
-    <View className=" h-lvh flex-1 justify-center items-center">
-      <Text className="text-5xl text-dark-200">AAja</Text>
+    <View className=" flex-1 bg-primary">
+      <Image source={images.bg} className="absolute w-full"></Image>
+      <ScrollView
+        className="flex-1 px-5"
+        showsVerticalScrollIndicator={false}
+        contentContainerStyle={{ paddingBottom: 10, minHeight: "100%" }}
+      >
+        <Image
+          source={icons.logo}
+          className="w-12 h-10 mt-20 mx-auto mb-5"
+        ></Image>
+      </ScrollView>
     </View>
   );
 }
