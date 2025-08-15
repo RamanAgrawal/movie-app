@@ -1,4 +1,4 @@
-import { Image, ImageBackground, StyleSheet, Text, View } from "react-native";
+import { Image, ImageBackground, Text, View } from "react-native";
 import React, { FC } from "react";
 import { Tabs } from "expo-router";
 import { icons } from "@/constants/icons";
@@ -120,5 +120,3 @@ const _layout = () => {
 };
 
 export default _layout;
-
-const styles = StyleSheet.create({});

@@ -1,4 +1,4 @@
-import { Image, StyleSheet, Text, TextInput, View } from "react-native";
+import { Image, TextInput, View } from "react-native";
 import React from "react";
 import { icons } from "@/constants/icons";
 
@@ -27,5 +27,3 @@ const SearchBar: React.FC<SearchBarProps> = ({ onPress, placeholder }) => {
 };
 
 export default SearchBar;
-
-const styles = StyleSheet.create({});
