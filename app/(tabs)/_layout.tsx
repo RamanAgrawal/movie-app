@@ -63,7 +63,7 @@ const TabIcon: FC<TabIconProps> = ({ tab, focused }) => {
       ) : (
         <ImageBackground
           source={images.highlight}
-          className="flex flex-row flex-1 min-w-[112px] min-h-16 mt-4 justify-center items-center rouneded-full overflow-hidden"
+          className="flex flex-row flex-1 min-w-[112px] min-h-16 mt-4 justify-center items-center rounded-full overflow-hidden"
         >
           <Image
             source={tab.options.tabBarIcon}
